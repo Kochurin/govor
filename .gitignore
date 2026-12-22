@@ -1,0 +1,9 @@
+CLAUDE.md
+.claude/
+graphify-out/
+.graphifyignore
+__pycache__/
+tests/out/
+govor.html
+*.log
+.env
